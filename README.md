@@ -6,10 +6,10 @@ Een verzameling Jupyter Notebooks voor een introductie tot Machine Learning. Gem
 
 | Notebook | Onderwerpen | Link |
 |---|---|---|
-| Regression | Lineaire en polynomiale regressie | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/DagmarFR02/workshopML/blob/main/1_Regressie.ipynb) |
-| Classification | Classificatie, decision trees, random forests en model evaluatie | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/DagmarFR02/workshopML/blob/main/2_Classificatie.ipynb) |
-| Neural Networks | PyTorch, CNN's en beeldherkenning met MNIST | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/DagmarFR02/workshopML/blob/main/3_NeuraleNetwerken.ipynb) |
-| Reinforcement Learning | Multi-Armed Bandits, SARSA en DQN | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/DagmarFR02/workshopML/blob/main/4_ReinforcementLearning.ipynb) |
+| Regression | Lineaire en polynomiale regressie | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://](https://colab.research.google.com/github.com/DagmarFR02/workshopML/blob/main/1_Regressie.ipynb) |
+| Classification | Classificatie, decision trees, random forests en model evaluatie | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://](https://colab.research.google.com/github.com/DagmarFR02/workshopML/blob/main/2_Classificatie.ipynb) |
+| Neural Networks | PyTorch, CNN's en beeldherkenning met MNIST | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://](https://colab.research.google.com/github.com/DagmarFR02/workshopML/blob/main/3_NeuraleNetwerken.ipynb) |
+| Reinforcement Learning | Multi-Armed Bandits, SARSA en DQN | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://](https://colab.research.google.com/github.com/DagmarFR02/workshopML/blob/main/4_ReinforcementLearning.ipynb) |
 
 ## Gebruik
 
