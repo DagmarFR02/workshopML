@@ -15,6 +15,8 @@ Een verzameling Jupyter Notebooks voor een introductie tot Machine Learning. Gem
 
 De notebooks zijn geschreven in het Nederlands en bedoeld voor gebruik in **Google Colab**. Klik op de badges om een notebook direct te openen.
 
+Wil je wijzigingen opslaan? Kies dan in Colab voor **Bestand → Een kopie opslaan in Drive**. Zo krijg je een eigen kopie die je kunt aanpassen zonder het originele bestand te wijzigen. Je kunt de notebooks ook downloaden als je liever lokaal werkt.
+
 De notebooks bevatten uitleg en opdrachten waarbij je zelf stukjes code aanvult. Je hoeft niet alles af te maken: sommige onderwerpen zijn bedoeld als extra uitdaging!
 
 ## Gebruikte libraries
